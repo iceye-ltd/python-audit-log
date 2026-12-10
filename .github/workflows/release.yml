@@ -5,6 +5,9 @@ name: Upload Python Package
   release:
     types: [created]
 
+permissions:
+  contents: read
+
 jobs:
   publish:
     runs-on: ubuntu-latest
