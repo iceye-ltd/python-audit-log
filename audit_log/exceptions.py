@@ -2,7 +2,7 @@ class AuditError(Exception):
     """General error in audit library"""
 
 
-class AuditValidationError(Exception):
+class AuditValidationError(AuditError):
     """Audit logging called without proper data"""
 
 
