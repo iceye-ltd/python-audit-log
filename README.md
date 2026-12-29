@@ -10,7 +10,16 @@ Then in your applications:
 
 `from audit_log.log import log`
 
-And invoke it with the proper arguments.
+When using the log function, you should wrap it in a try-except block to catch any exceptions that might be raised. For example:
+
+```python
+from audit_log.log import log
+
+try:
+    log(...)
+except AuditError:
+    logger.exception("Failed to log audit event")
+```
 
 ## Contributing
 
